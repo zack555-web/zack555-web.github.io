@@ -1,5 +1,5 @@
 {
-  "recordCount": 235,
+  "recordCount": 239,
   "records": [
     {
       "date": "2026-09-13",
@@ -1410,6 +1410,30 @@
       "practiceType": "Sentence Practice",
       "duration": 27,
       "session": "2026-11-30 - Sentence Practice"
+    },
+    {
+      "date": "2026-12-01",
+      "practiceType": "NativeCamp",
+      "duration": 25,
+      "session": "2026-12-01 - NativeCamp"
+    },
+    {
+      "date": "2026-12-01",
+      "practiceType": "Sentence Practice",
+      "duration": 35,
+      "session": "2026-12-01 - Sentence Practice"
+    },
+    {
+      "date": "2026-12-01",
+      "practiceType": "Reading",
+      "duration": 29,
+      "session": "2026-12-01 - Reading"
+    },
+    {
+      "date": "2026-12-01",
+      "practiceType": "Listening",
+      "duration": 33,
+      "session": "2026-12-01 - Listening"
     }
   ]
 }
