@@ -1,5 +1,5 @@
 {
-  "recordCount": 239,
+  "recordCount": 250,
   "records": [
     {
       "date": "2026-09-13",
@@ -1434,6 +1434,72 @@
       "practiceType": "Listening",
       "duration": 33,
       "session": "2026-12-01 - Listening"
+    },
+    {
+      "date": "2026-12-02",
+      "practiceType": "Sentence Practice",
+      "duration": 14,
+      "session": "2026-12-02 - Sentence Practice"
+    },
+    {
+      "date": "2026-12-02",
+      "practiceType": "Sentence Practice",
+      "duration": 10,
+      "session": "2026-12-02 - Sentence Practice"
+    },
+    {
+      "date": "2026-12-02",
+      "practiceType": "Sentence Practice",
+      "duration": 17,
+      "session": "2026-12-02 - Sentence Practice"
+    },
+    {
+      "date": "2026-12-02",
+      "practiceType": "NativeCamp",
+      "duration": 25,
+      "session": "2026-12-02 - NativeCamp"
+    },
+    {
+      "date": "2026-12-02",
+      "practiceType": "Sentence Practice",
+      "duration": 41,
+      "session": "2026-12-02 - Sentence Practice"
+    },
+    {
+      "date": "2026-12-02",
+      "practiceType": "Reading",
+      "duration": 15,
+      "session": "2026-12-02 - Reading"
+    },
+    {
+      "date": "2026-12-02",
+      "practiceType": "Reading",
+      "duration": 26,
+      "session": "2026-12-02 - Reading"
+    },
+    {
+      "date": "2026-12-02",
+      "practiceType": "Listening",
+      "duration": 26,
+      "session": "2026-12-02 - Listening"
+    },
+    {
+      "date": "2026-12-03",
+      "practiceType": "Listening",
+      "duration": 19,
+      "session": "2026-12-03 - Listening"
+    },
+    {
+      "date": "2026-12-03",
+      "practiceType": "Listening",
+      "duration": 8,
+      "session": "2026-12-03 - Listening"
+    },
+    {
+      "date": "2026-12-03",
+      "practiceType": "NativeCamp",
+      "duration": 25,
+      "session": "2026-12-03 - NativeCamp"
     }
   ]
 }
