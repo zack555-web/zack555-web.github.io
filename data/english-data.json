@@ -1,5 +1,5 @@
 {
-  "recordCount": 250,
+  "recordCount": 251,
   "records": [
     {
       "date": "2026-09-13",
@@ -1500,6 +1500,12 @@
       "practiceType": "NativeCamp",
       "duration": 25,
       "session": "2026-12-03 - NativeCamp"
+    },
+    {
+      "date": "2026-12-04",
+      "practiceType": "Sentence Practice",
+      "duration": 24,
+      "session": "2026-12-04 - Sentence Practice"
     }
   ]
 }
