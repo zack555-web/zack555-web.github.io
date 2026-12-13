@@ -1213,7 +1213,7 @@
       "lbm": 56.2
     }
   ],
-  "stepsRecordCount": 419,
+  "stepsRecordCount": 420,
   "stepsRecords": [
     {
       "date": "2025-10-15",
@@ -2890,6 +2890,10 @@
     {
       "date": "2026-12-11",
       "steps": 5135
+    },
+    {
+      "date": "2026-12-12",
+      "steps": 1952
     }
   ]
 }
