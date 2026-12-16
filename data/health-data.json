@@ -1,5 +1,5 @@
 {
-  "recordCount": 174,
+  "recordCount": 175,
   "records": [
     {
       "date": "2025-10-15",
@@ -1218,9 +1218,16 @@
       "bodyFat": 23.9,
       "bmi": 26.3,
       "lbm": 56.5
+    },
+    {
+      "date": "2026-12-15",
+      "weight": 73.5,
+      "bodyFat": 23.7,
+      "bmi": 26,
+      "lbm": 56.1
     }
   ],
-  "stepsRecordCount": 421,
+  "stepsRecordCount": 422,
   "stepsRecords": [
     {
       "date": "2025-10-15",
@@ -2905,6 +2912,10 @@
     {
       "date": "2026-12-13",
       "steps": 12760
+    },
+    {
+      "date": "2026-12-14",
+      "steps": 3067
     }
   ]
 }
