@@ -1,5 +1,5 @@
 {
-  "recordCount": 286,
+  "recordCount": 287,
   "records": [
     {
       "date": "2026-09-13",
@@ -1704,6 +1704,12 @@
       "practiceType": "Reading",
       "duration": 32,
       "session": "2026-12-15 - Reading"
+    },
+    {
+      "date": "2026-12-16",
+      "practiceType": "Sentence Practice",
+      "duration": 19,
+      "session": "2026-12-16 - Sentence Practice"
     },
     {
       "date": "2026-12-16",
