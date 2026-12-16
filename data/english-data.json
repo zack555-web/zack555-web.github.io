@@ -1,5 +1,5 @@
 {
-  "recordCount": 281,
+  "recordCount": 286,
   "records": [
     {
       "date": "2026-09-13",
@@ -1686,6 +1686,36 @@
       "practiceType": "Sentence Practice",
       "duration": 12,
       "session": "2026-12-14 - Sentence Practice"
+    },
+    {
+      "date": "2026-12-15",
+      "practiceType": "Sentence Practice",
+      "duration": 26,
+      "session": "2026-12-15 - Sentence Practice"
+    },
+    {
+      "date": "2026-12-15",
+      "practiceType": "Listening",
+      "duration": 42,
+      "session": "2026-12-15 - Listening"
+    },
+    {
+      "date": "2026-12-15",
+      "practiceType": "Reading",
+      "duration": 32,
+      "session": "2026-12-15 - Reading"
+    },
+    {
+      "date": "2026-12-16",
+      "practiceType": "Listening",
+      "duration": 39,
+      "session": "2026-12-16 - Listening"
+    },
+    {
+      "date": "2026-12-16",
+      "practiceType": "Reading",
+      "duration": 14,
+      "session": "2026-12-16 - Reading"
     }
   ]
 }
