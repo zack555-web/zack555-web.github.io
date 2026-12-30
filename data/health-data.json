@@ -1395,7 +1395,7 @@
       "lbm": 55.8
     }
   ],
-  "stepsRecordCount": 440,
+  "stepsRecordCount": 441,
   "stepsRecords": [
     {
       "date": "2025-10-15",
@@ -3135,27 +3135,31 @@
     },
     {
       "date": "2026-12-23",
-      "steps": 5694
+      "steps": 8193
     },
     {
       "date": "2026-12-24",
-      "steps": 2359
+      "steps": 3976
     },
     {
       "date": "2026-12-25",
-      "steps": 5555
+      "steps": 7354
     },
     {
       "date": "2026-12-26",
-      "steps": 4744
+      "steps": 5636
     },
     {
       "date": "2026-12-27",
-      "steps": 4558
+      "steps": 5458
     },
     {
       "date": "2026-12-28",
-      "steps": 9711
+      "steps": 11566
+    },
+    {
+      "date": "2026-12-29",
+      "steps": 10491
     }
   ]
 }
